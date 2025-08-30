@@ -1,0 +1,255 @@
+{
+  "domains": {
+    "web development": {
+      "courses": [
+        {
+          "title": "HTML & CSS Foundations",
+          "provider": "FreeCodeCamp",
+          "url": "https://www.freecodecamp.org/learn/",
+          "level": "beginner",
+          "est_hours": 20
+        },
+        {
+          "title": "JavaScript Basics",
+          "provider": "MDN + Practice",
+          "url": "https://developer.mozilla.org/",
+          "level": "beginner",
+          "est_hours": 18
+        },
+        {
+          "title": "React Fundamentals",
+          "provider": "Codecademy",
+          "url": "https://www.codecademy.com/",
+          "level": "intermediate",
+          "est_hours": 25
+        },
+        {
+          "title": "Node & Express Essentials",
+          "provider": "Udemy",
+          "url": "https://www.udemy.com/",
+          "level": "intermediate",
+          "est_hours": 24
+        },
+        {
+          "title": "Advanced Frontend Patterns",
+          "provider": "Frontend Masters",
+          "url": "https://frontendmasters.com/",
+          "level": "advanced",
+          "est_hours": 22
+        }
+      ],
+      "projects": [
+        {
+          "title": "Responsive Portfolio Site",
+          "summary": "Build a personal portfolio with accessibility & responsive design.",
+          "level": "beginner",
+          "repo_idea": "Multi-page site with semantic HTML and CSS Grid."
+        },
+        {
+          "title": "API-Powered Weather App",
+          "summary": "Fetch real-time weather and render charts.",
+          "level": "intermediate",
+          "repo_idea": "OpenWeatherMap + local storage + offline fallback."
+        },
+        {
+          "title": "Full-Stack Task Manager",
+          "summary": "CRUD app with authentication & REST API.",
+          "level": "intermediate",
+          "repo_idea": "React + Flask/Express + JWT."
+        },
+        {
+          "title": "SSR Blog Platform",
+          "summary": "SEO-friendly blog with comments & admin dashboard.",
+          "level": "advanced",
+          "repo_idea": "Next.js/Nuxt + Postgres + caching."
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Flexbox & Grid Deep Dive",
+          "source": "CSS-Tricks",
+          "url": "https://css-tricks.com/",
+          "level": "beginner"
+        },
+        {
+          "title": "Browser DevTools Power Tips",
+          "source": "Chrome DevTools",
+          "url": "https://developer.chrome.com/docs/devtools/",
+          "level": "intermediate"
+        },
+        {
+          "title": "Web Performance Optimization",
+          "source": "Web.dev",
+          "url": "https://web.dev/fast/",
+          "level": "advanced"
+        }
+      ]
+    },
+    "data science": {
+      "courses": [
+        {
+          "title": "Python for Data Analysis",
+          "provider": "Kaggle",
+          "url": "https://www.kaggle.com/learn",
+          "level": "beginner",
+          "est_hours": 15
+        },
+        {
+          "title": "Statistics Essentials",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/",
+          "level": "beginner",
+          "est_hours": 18
+        },
+        {
+          "title": "Machine Learning",
+          "provider": "Andrew Ng (Coursera)",
+          "url": "https://www.coursera.org/learn/machine-learning",
+          "level": "intermediate",
+          "est_hours": 40
+        },
+        {
+          "title": "Deep Learning Specialization",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/specializations/deep-learning",
+          "level": "advanced",
+          "est_hours": 60
+        }
+      ],
+      "projects": [
+        {
+          "title": "EDA + Dashboard",
+          "summary": "Explore a public dataset and build a dashboard.",
+          "level": "beginner",
+          "repo_idea": "Pandas + Plotly Dash/Streamlit."
+        },
+        {
+          "title": "ML Pipeline",
+          "summary": "End-to-end classification or regression project.",
+          "level": "intermediate",
+          "repo_idea": "Scikit-learn + MLflow + unit tests."
+        },
+        {
+          "title": "NLP Mini-App",
+          "summary": "Text classification or summarization.",
+          "level": "advanced",
+          "repo_idea": "Hugging Face Transformers + FastAPI/Flask UI."
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "Pandas Cookbook",
+          "source": "GitHub",
+          "url": "https://github.com/jvns/pandas-cookbook",
+          "level": "beginner"
+        },
+        {
+          "title": "Feature Engineering",
+          "source": "Kaggle",
+          "url": "https://www.kaggle.com/learn",
+          "level": "intermediate"
+        },
+        {
+          "title": "MLOps Intro",
+          "source": "Google Cloud",
+          "url": "https://cloud.google.com/architecture/mlops",
+          "level": "advanced"
+        }
+      ]
+    },
+    "cybersecurity": {
+      "courses": [
+        {
+          "title": "Cybersecurity Basics",
+          "provider": "Cisco",
+          "url": "https://skillsforall.com/",
+          "level": "beginner",
+          "est_hours": 14
+        },
+        {
+          "title": "Network Security",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/",
+          "level": "intermediate",
+          "est_hours": 24
+        },
+        {
+          "title": "Offensive Security Concepts",
+          "provider": "PortSwigger",
+          "url": "https://portswigger.net/web-security",
+          "level": "advanced",
+          "est_hours": 30
+        }
+      ],
+      "projects": [
+        {
+          "title": "Home Lab Setup",
+          "summary": "Virtualized lab with vulnerable machines.",
+          "level": "beginner",
+          "repo_idea": "VirtualBox + OWASP Juice Shop."
+        },
+        {
+          "title": "Web App Pentest",
+          "summary": "Run OWASP Top 10 checks and report.",
+          "level": "intermediate",
+          "repo_idea": "Burp Suite + custom findings template."
+        },
+        {
+          "title": "SIEM Playbook",
+          "summary": "Rules & detections with sample logs.",
+          "level": "advanced",
+          "repo_idea": "ELK Stack + Sigma rules."
+        }
+      ],
+      "tutorials": [
+        {
+          "title": "OWASP Top 10",
+          "source": "OWASP",
+          "url": "https://owasp.org/www-project-top-ten/",
+          "level": "beginner"
+        },
+        {
+          "title": "Burp Suite Labs",
+          "source": "PortSwigger",
+          "url": "https://portswigger.net/web-security",
+          "level": "intermediate"
+        },
+        {
+          "title": "MITRE ATT&CK",
+          "source": "MITRE",
+          "url": "https://attack.mitre.org/",
+          "level": "advanced"
+        }
+      ]
+    }
+  },
+  "platforms": [
+    { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "focus": ["web development"] },
+    { "name": "Coursera", "url": "https://www.coursera.org", "focus": ["data science", "cybersecurity", "web development"] },
+    { "name": "Kaggle", "url": "https://www.kaggle.com/learn", "focus": ["data science"] },
+    { "name": "Frontend Masters", "url": "https://frontendmasters.com", "focus": ["web development"] }
+  ],
+  "certifications": [
+    {
+      "title": "Meta Front-End Developer",
+      "issuer": "Coursera",
+      "domains": ["web development"],
+      "levels": ["beginner", "intermediate"],
+      "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer"
+    },
+    {
+      "title": "Google Data Analytics",
+      "issuer": "Coursera",
+      "domains": ["data science"],
+      "levels": ["beginner", "intermediate"],
+      "url": "https://www.coursera.org/professional-certificates/google-data-analytics"
+    },
+    {
+      "title": "CompTIA Security+",
+      "issuer": "CompTIA",
+      "domains": ["cybersecurity"],
+      "levels": ["intermediate", "advanced"],
+      "url": "https://www.comptia.org/certifications/security"
+    }
+  ]
+}
